@@ -91,36 +91,81 @@ store = {
   reviews: {
     // When on a single spot, use the spot slice.
     spot: {
-      [reviewId]: {
-        reviewData,
+      1: {
+            "id": 1,
+            "spotId": 1,
+            "userId": 2,
+            "review": "Good place!",
+            "stars": 5,,
         User: {
-          userData,
+                "id": 2,
+                "firstName": "Fake",
+                "lastName": "One",
         },
-        ReviewImages: [imagesData],
+        ReviewImages: [
+                {
+                    "id": 1,
+                    "url": "image url"
+                }
+            ],
       },
       optionalOrderedList: [],
     },
     // When on the user's reviews, use the user slice.
     user: {
-      [reviewId]: {
-        reviewData,
+      3: {
+            "id": 3,
+            "spotId": 3,
+            "userId": 1,
+            "review": "Too wet",
+            "stars": 1,
         User: {
-          userData,
+               "id": 1,
+                "firstName": "Demo",
+                "lastName": "Lition"
         },
         Spot: {
-          spotData,
-        },
-        ReviewImages: [imagesData],
+                "id": 3,
+                "ownerId": 3,
+                "address": "10 Seaside Lane",
+                "city": "City of Atlantis",
+                "state": "Atlantis",
+                "country": "United States of America",
+                "lat": -26.6841201,
+                "lng": -122.0173401,
+                "name": "Atlantis",
+                "price": 7500000,
+                "previewImage": "image url"        },
+        ReviewImages: [
+                {
+                    "id": 3,
+                    "url": "image url"
+                }
+            ],
       },
       optionalOrderedList: [],
     },
   },
   bookings: {
     user: {
-      [bookingId]: {
-        bookingData,
+      3: {
+            "id": 3,
+            "spotId": 3,
+            "userId": 1,
+            "startDate": "2023-09-10T00:00:00.000Z",
+            "endDate": "2023-09-15T00:00:00.000Z",
         Spot: {
-          spotData,
+                "id": 3,
+                "ownerId": 3,
+                "address": "10 Seaside Lane",
+                "city": "City of Atlantis",
+                "state": "Atlantis",
+                "country": "United States of America",
+                "lat": -26.6841201,
+                "lng": -122.0173401,
+                "name": "Atlantis",
+                "price": 7500000,
+                "previewImage": "image url"
         },
       },
       optionalOrderedList: [],
@@ -128,8 +173,12 @@ store = {
     // Note here that your responses can actually be different here as well.
     // HINT: What information should you see if you own this spot? (Refer to API Docs).
     spot: {
-      [bookingId]: {
-        bookingData,
+      1: {
+            "id": 1,
+            "spotId": 1,
+            "userId": 2,
+            "startDate": "2023-07-10T00:00:00.000Z",
+            "endDate": "2023-12-15T00:00:00.000Z",
       },
       optionalOrderedList: [],
     },
