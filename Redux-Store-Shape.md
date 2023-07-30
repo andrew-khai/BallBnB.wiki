@@ -57,34 +57,32 @@ store = {
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
-      {
-            "id": 1,
-            "ownerId": 1,
-            "address": "123 Disney Lane",
-            "city": "San Francisco",
-            "state": "California",
-            "country": "United States of America",
-            "lat": 37.7645358,
-            "lng": -122.4730327,
-            "name": "Matterhorn Basketball Court",
-            "description": "Ever wonder what's at the top of the mountain? Well here's the secret it's the Matterhorn Basketball Court!",
-            "price": 1234,
-            "previewImage": "image url",
-            "avgRating": 3.5
-        }
-      SpotImages: [
+    "id": 1,
+    "ownerId": 1,
+    "address": "123 Disney Lane",
+    "city": "San Francisco",
+    "state": "California",
+    "country": "United States of America",
+    "lat": 37.7645358,
+    "lng": -122.4730327,
+    "name": "Matterhorn Basketball Court",
+    "description": "Ever wonder what's at the top of the mountain? Well here's the secret it's the Matterhorn Basketball Court!",
+    "price": 1234,
+    "numReviews": 2,
+    "avgStarRating": 3.5
+    "SpotImages": [
         {
             "id": 1,
             "url": "image url",
             "preview": true
         }
     ],
-      Owner: {
-        {
+    "Owner": {
         "id": 1,
         "firstName": "Demo",
         "lastName": "Lition"
-    }
+    },
+}
       },
     },
   },
