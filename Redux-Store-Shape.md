@@ -5,8 +5,20 @@ store = {
     // Notice there are two slices of state within spots. This is to handle your two different routes for getting a spot.
     // Refer to your API Docs to get more information.
     allSpots: {
-      [spotId]: {
-        spotData,
+      1: {
+            "id": 1,
+            "ownerId": 1,
+            "address": "123 Disney Lane",
+            "city": "San Francisco",
+            "state": "California",
+            "country": "United States of America",
+            "lat": 37.7645358,
+            "lng": -122.4730327,
+            "name": "Matterhorn Basketball Court",
+            "description": "Ever wonder what's at the top of the mountain? Well here's the secret it's the Matterhorn Basketball Court!",
+            "price": 1234,
+            "previewImage": "image url",
+            "avgRating": 3.5
       },
       // These optional ordered lists are for you to be able to store an order in which you want your data displayed.
       // you can do this on the frontend instead of in your slice is state which is why it is optional.
